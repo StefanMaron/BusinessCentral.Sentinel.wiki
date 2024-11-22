@@ -13,3 +13,4 @@ Ideas for some more Rules:
 - Warn on huge tables/ quick data growth
 - Consider configuring non-posting numberseries to allow gaps to increase performance
 - Consider enabling Tri-State Locking feature to increase performance
+- Consider setting up reports 299, 499, 6651, 6661 to delete old posted documents to prevent the database from overgrowing
