@@ -1,8 +1,8 @@
 
-- [ ] Setup to disable/set Severity per rule
+- [X] Setup to disable/set Severity per rule
 - [ ] predefined page views to make filtering easier
 - [ ] Some kind of notification setup, maybe email?
-- [ ] Custom telemetry for the rules. I am not quite sure yet how to emit them the best way (like how often, batch vs directly)
+- [X] Custom telemetry for the rules. I am not quite sure yet how to emit them the best way (like how often, batch vs directly)
 - [ ] Job queue runner with automatic setup, and a rule informing about the Job queue for alerts missing
 - [ ] A Card Page to view details about an alert in a better way (the list can get messy with longer descriptions)
 - [ ] Create a Role Center to have a good overview over your environment and the Alerts
